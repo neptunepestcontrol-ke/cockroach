@@ -1,5 +1,10 @@
 (function(){
 var C=window.NEPTUNE,svc=document.body.dataset.service,P=C.pricing[svc];
+// Google tag (loads from config.js, so one ID per repo)
+if(C.googleTagId){var gs=document.createElement("script");gs.async=true;gs.src="https://www.googletagmanager.com/gtag/js?id="+C.googleTagId;document.head.appendChild(gs);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",C.googleTagId)}
+function conv(l){if(window.gtag&&C.googleTagId&&l)gtag("event","conversion",{send_to:C.googleTagId+"/"+l})}
+if(/thanks/.test(location.pathname))conv(C.leadConversionLabel);
+document.addEventListener("click",function(e){var a=e.target.closest("a[href^='tel:']");if(a)conv(C.callConversionLabel)});
 function wa(t){return "https://wa.me/"+C.whatsapp+"?text="+encodeURIComponent(t)}
 var ks=function(n){return "KSh "+n.toLocaleString("en-KE")};
 // Image slots: missing files show a clear IMAGE NEEDED box
@@ -23,6 +28,7 @@ var f=document.getElementById("qf");
 if(f)f.addEventListener("submit",function(e){e.preventDefault();var d=new FormData(f);window.open(wa("Hello Neptune, I need "+document.body.dataset.name+". Name: "+d.get("name")+". Phone: "+d.get("phone")+". Area: "+d.get("area")+". Bedrooms: "+d.get("beds")+"."),"_blank");if(C.thanksPage)setTimeout(function(){location.href=C.thanksPage},400)});
 var sm=document.getElementById("showmore");if(sm)sm.addEventListener("click",function(){document.querySelectorAll(".fq.more").forEach(function(d){d.hidden=false});sm.remove()});
 var bg=document.getElementById("burger"),nv=document.getElementById("nav");if(bg&&nv){bg.addEventListener("click",function(){bg.setAttribute("aria-expanded",nv.classList.toggle("open"))});nv.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){nv.classList.remove("open");bg.setAttribute("aria-expanded","false")})})}
+if(ww)ww.addEventListener("click",function(e){e.preventDefault();window.open(ww.href,"_blank");if(C.thanksPage)setTimeout(function(){location.href=C.thanksPage},400)});
 document.querySelectorAll("[data-wa]").forEach(function(a){a.href=wa(a.dataset.wa)});
 if(C.otherPage){var ca=document.getElementById("crossa"),cp=document.getElementById("cross");if(ca&&cp){ca.href=C.otherPage;cp.hidden=false}}
 document.querySelectorAll("[data-tel]").forEach(function(a){a.href="tel:"+C.phone;if(a.dataset.tel==="1")a.textContent="Call "+C.phoneDisplay})})();

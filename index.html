@@ -3,7 +3,27 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+</script>
+  <!-- Event snippet for Click to call conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18401233087/Z4-FCLfOzccdEL-RssZE',
+      'value': 1.0,
+      'currency': 'USD',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Best Cockroach Extermination Nairobi | Cockroach Control & Fumigation Near Me | 4-Month Guarantee | Neptune Pest Control</title><meta name="description" content="Cockroach extermination in Nairobi from KSh 3,000. One fee, a 4-month guarantee and free re-treatments. Call or WhatsApp for a free quote."><link rel="icon" href="assets/img/favicon.png"><link rel="stylesheet" href="assets/css/style.css"></head>
 <body id="top" data-service="cockroach" data-name="cockroach extermination in Nairobi">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>

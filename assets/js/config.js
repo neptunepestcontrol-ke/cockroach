@@ -4,7 +4,7 @@ window.NEPTUNE = {
   adsId: "AW-18401233087",
 callLabel: "3yx3CLvh8MwdEL-RssZE",
 quoteLabel: "aOFcCL2J98wdEL-RssZE",
-ga4Id: "",
+ga4Id: "G-3WPHWHP41P",
   thanksPage: "thanks.html",       // page opened after the form is sent. Set to "" to turn it off
   otherPage: "https://neptunepestcontrol-ke.github.io/bedbugs/",                   // optional: paste the live address of the other service page to show a link to it
   discount: 0.10,                  // 10% offer. Set to 0 to remove it.

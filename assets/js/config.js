@@ -2,7 +2,7 @@
 window.NEPTUNE = {
   phone: "+254716505064", phoneDisplay: "0716 505 064", whatsapp: "254716505064",
   adsId: "AW-18401233087",
-callLabel: "Z4-FCLfOzccdEL-RssZE",
+callLabel: "3yx3CLvh8MwdEL-RssZE",
 quoteLabel: "aOFcCL2J98wdEL-RssZE",
 ga4Id: "",
   thanksPage: "thanks.html",       // page opened after the form is sent. Set to "" to turn it off

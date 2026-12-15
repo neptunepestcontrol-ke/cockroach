@@ -1,9 +1,10 @@
 // EDIT HERE: phone, WhatsApp and pricing. Used by both pages.
 window.NEPTUNE = {
   phone: "+254716505064", phoneDisplay: "0716 505 064", whatsapp: "254716505064",
-  googleTagId: "AW-18401233087",
-leadConversionLabel: "",
-callConversionLabel: "",
+  adsId: "AW-18401233087",
+callLabel: "Z4-FCLfOzccdEL-RssZE",
+quoteLabel: "aOFcCL2J98wdEL-RssZE",
+ga4Id: "",
   thanksPage: "thanks.html",       // page opened after the form is sent. Set to "" to turn it off
   otherPage: "https://neptunepestcontrol-ke.github.io/bedbugs/",                   // optional: paste the live address of the other service page to show a link to it
   discount: 0.10,                  // 10% offer. Set to 0 to remove it.

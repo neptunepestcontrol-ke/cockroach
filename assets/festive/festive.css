@@ -1,0 +1,32 @@
+/* Festive layer. Adds decoration only. Nothing here changes text, buttons, prices or tracking. */
+.fest-snow{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:25}
+.fest .hd3::after{content:"";position:absolute;left:0;right:0;bottom:-11px;height:22px;pointer-events:none;z-index:6;
+background:
+ linear-gradient(#0c2010,#0c2010) 0 3px/100% 2px no-repeat,
+ radial-gradient(circle at 9px 13px,#ff5a5a 0 4.5px,transparent 5px),
+ radial-gradient(circle at 27px 13px,#ffd25a 0 4.5px,transparent 5px),
+ radial-gradient(circle at 45px 13px,#8be86f 0 4.5px,transparent 5px),
+ radial-gradient(circle at 63px 13px,#fff 0 4.5px,transparent 5px);
+background-size:100% 2px,72px 22px,72px 22px,72px 22px,72px 22px;background-repeat:no-repeat,repeat-x,repeat-x,repeat-x,repeat-x;
+animation:fest-tw 2.2s ease-in-out infinite alternate}
+@keyframes fest-tw{from{filter:brightness(.8)}to{filter:brightness(1.25)}}
+.fest-strip{position:relative;background:var(--card,#fff);color:#1c2a1d;text-align:center;padding-top:10px}
+.fest-strip::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:repeating-linear-gradient(135deg,#fff 0 8px,#c8102e 8px 16px)}
+.fest-sky{height:24px;overflow:hidden;position:relative}
+.fest-fly{position:absolute;left:0;top:0;width:84px;animation:fest-fly 22s linear infinite}
+.fest-fly svg{display:block;width:84px;height:auto;animation:fest-bob 2.4s ease-in-out infinite alternate}
+@keyframes fest-fly{from{transform:translateX(-100px)}to{transform:translateX(100vw)}}
+@keyframes fest-bob{from{transform:translateY(-3px)}to{transform:translateY(3px)}}
+.fest-greet{padding:0 14px 8px;line-height:1.2}
+.fest-greet b{display:inline;font:400 28px/1.1 "Great Vibes","Segoe Script","Brush Script MT","Snell Roundhand",cursive;background:linear-gradient(90deg,#c8102e,#1f8f3a);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 4px}
+.fest-greet span{display:inline;margin-left:6px;font-size:11px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:var(--mut,#5f6f5f)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .fest-greet b{background-image:linear-gradient(90deg,#ff7a7a,#8be86f)}}
+.fest .hphoto{position:relative}
+.fest-badge{position:absolute;left:-4px;bottom:-16px;width:100px;pointer-events:none;filter:drop-shadow(0 3px 4px #0003)}
+.fest-badge svg{display:block;width:100%;height:auto}
+.fest .hd3 a.logo{position:relative}
+.fest .hd3 a.logo::after{content:"";position:absolute;right:-20px;top:-6px;width:34px;height:30px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 30'%3E%3Cpath d='M16 18Q6 10 2 18Q8 26 16 18ZM16 18Q22 8 32 12Q28 24 16 18Z' fill='%231f8f3a' stroke='%23176b2c'/%3E%3Cpath d='M16 14Q8 4 3 8Q8 15 16 14ZM17 14Q26 4 31 8Q26 15 17 14Z' fill='%23d6203a'/%3E%3Ccircle cx='16' cy='14' r='3' fill='%23b3122b'/%3E%3Ccircle cx='13' cy='22' r='2' fill='%23d6203a'/%3E%3Ccircle cx='19' cy='23' r='2' fill='%23d6203a'/%3E%3C/svg%3E") no-repeat center/contain}
+.fest .kick::before{content:"\2744\00a0"}.fest .kick::after{content:"\00a0\2744"}
+.fest .ft3{position:relative}
+.fest .ft3::before{content:"";position:absolute;left:0;right:0;top:0;height:14px;pointer-events:none;background:radial-gradient(circle at 11px 0,#fff 0 10px,transparent 10.5px) 0 0/22px 14px repeat-x}
+@media(prefers-reduced-motion:reduce){.fest .hd3::after,.fest-fly,.fest-fly svg{animation:none}.fest-fly{left:50%;margin-left:-42px}}

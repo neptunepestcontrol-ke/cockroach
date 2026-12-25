@@ -30,3 +30,4 @@ animation:fest-tw 2.2s ease-in-out infinite alternate}
 .fest .ft3{position:relative}
 .fest .ft3::before{content:"";position:absolute;left:0;right:0;top:0;height:14px;pointer-events:none;background:radial-gradient(circle at 11px 0,#fff 0 10px,transparent 10.5px) 0 0/22px 14px repeat-x}
 @media(prefers-reduced-motion:reduce){.fest .hd3::after,.fest-fly,.fest-fly svg{animation:none}.fest-fly{left:50%;margin-left:-42px}}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .fest-fly svg{filter:brightness(2.6)}}
